@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>I'm Sorry ❤️</title>
+    <!-- Use deeply calming, round, & premium font -->
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <!-- FontAwesome for cute icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Background Music -->
+    <!-- Note: Browsers require user interaction to play audio, handled via JS -->
+    <audio id="bg-music" loop>
+        <source src="https://cdn.pixabay.com/audio/2022/05/27/audio_1808fbf07a.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+
+    <!-- Floating Emojis Background Layer -->
+    <div class="floating-emojis"></div>
+
+    <!-- Music Toggle Button -->
+    <button id="music-toggle" class="music-btn" aria-label="Toggle Music">
+        <i class="fas fa-volume-mute"></i>
+    </button>
+
+    <div class="container">
+        <!-- 1. Hero Section -->
+        <section class="hero glass-card fade-in">
+            <h1 class="hero-title">sorry di vennamavaleyy</h1>
+            <p class="hero-subtitle">Please take a moment to hear me out ❤️</p>
+        </section>
+
+        <!-- 2. Apology Message (Typing Effect) -->
+        <section class="apology-msg fade-in">
+            <div class="glass-card">
+                <p id="typing-text"></p>
+                <!-- JS will inject the typing text here -->
+            </div>
+        </section>
+
+        <!-- 3. My Feelings Section -->
+        <section class="feelings fade-in">
+            <h2>What I'm Feeling</h2>
+            <div class="cards-grid">
+                <div class="emotion-card">
+                    <span class="emoji">😔</span>
+                    <h3>Regret</h3>
+                    <p>I feel bad for hurting you</p>
+                </div>
+                <div class="emotion-card">
+                    <span class="emoji">💔</span>
+                    <h3>Guilt</h3>
+                    <p>I know I made a mistake</p>
+                </div>
+                <div class="emotion-card">
+                    <span class="emoji">🥺</span>
+                    <h3>Missing You</h3>
+                    <p>Things don't feel right without you</p>
+                </div>
+                <div class="emotion-card">
+                    <span class="emoji">❤️</span>
+                    <h3>Care</h3>
+                    <p>You truly matter to me</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. What I Realized Section -->
+        <section class="realizations fade-in">
+            <h2>What I Realized</h2>
+            <div class="glass-card list-card">
+                <ul>
+                    <li><i class="fas fa-leaf"></i> I should have listened better</li>
+                    <li><i class="fas fa-leaf"></i> I didn’t understand your feelings properly</li>
+                    <li><i class="fas fa-leaf"></i> I value you more than my ego</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- 5. Promises Section -->
+        <section class="promises fade-in">
+            <h2>My Promises to You</h2>
+            <div class="glass-card list-card">
+                <ul>
+                    <li><i class="fas fa-star" style="color: #ffd700;"></i> I will communicate better with you</li>
+                    <li><i class="fas fa-star" style="color: #ffd700;"></i> I will deeply respect your feelings</li>
+                    <li><i class="fas fa-star" style="color: #ffd700;"></i> I will learn and grow from this mistake</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- 6. Personal Message Section -->
+        <section class="personal-message fade-in">
+            <div class="glass-card highlight-card">
+                <h2>A Message For You</h2>
+                <p>sorry di kullachee eni pesa pesa phone la cut pannamatan.. maniche marupadiyum normal ah pesuva nu nambaran.. appdiya antha last la iruka video uh pathutu poiru</p>
+            </div>
+        </section>
+
+        <!-- 8. Final Section (Call to Action) -->
+        <section class="call-to-action fade-in">
+            <p class="closing-line">I’m not asking you to forget, just a chance to make things right.</p>
+            <div class="cta-buttons">
+                <!-- Heartwarming actions -->
+                <button class="btn btn-primary" onclick="triggerHearts()">Forgive Me ❤️</button>
+                <button class="btn btn-secondary" onclick="alert('Take all the time you need. I\'ll be here. 😊⏳')">Take Your Time ⏳</button>
+                <div style="flex-basis: 100%; height: 0;"></div> <!-- Force new line -->
+                <button id="open-video-btn" class="btn btn-primary">
+                    <i class="fas fa-play-circle" style="margin-right: 8px;"></i> this is for you my gurl!!
+                </button>
+            </div>
+        </section>
+    </div>
+
+    <!-- Video Modal -->
+    <div id="video-modal" class="video-modal">
+        <div class="video-modal-content glass-card">
+            <button id="close-video-btn" class="close-btn" aria-label="Close Video">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="video-wrapper">
+                <video id="apology-video" controls>
+                    <source src="voice sound.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
